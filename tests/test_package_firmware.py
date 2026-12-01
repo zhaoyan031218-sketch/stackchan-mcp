@@ -99,3 +99,34 @@ def test_failed_zip_verification_keeps_old_release_and_removes_partial_file(
         package_firmware(build, boot_app0, output, "verification-only")
     assert output.read_bytes() == b"previous validated package"
     assert list(output.parent.iterdir()) == [output]
+
+
+def test_custom_readme_replaces_generated_instructions_and_is_checksummed(tmp_path: Path) -> None:
+    build, boot_app0, output = make_build(tmp_path)
+    readme = tmp_path / "release-notes.txt"
+    content = "CoreS3 新表情升级\n保留设备已保存的配置。\n".encode()
+    readme.write_bytes(content)
+    package_firmware(build, boot_app0, output, "verification-only", readme=readme)
+    with zipfile.ZipFile(output) as archive:
+        assert archive.read("README-zh.txt") == content
+        assert len(archive.namelist()) == 7
+        checksums = dict(line.split("  ", 1)[::-1]
+                         for line in archive.read("SHA256SUMS.txt").decode().splitlines())
+        assert checksums["README-zh.txt"] == hashlib.sha256(content).hexdigest()
+        assert archive.testzip() is None
+
+
+@pytest.mark.parametrize("contents", [None, b"", b"\xff"])
+def test_missing_empty_or_non_utf8_readme_preserves_existing_package(
+    tmp_path: Path, contents: bytes | None
+) -> None:
+    build, boot_app0, output = make_build(tmp_path)
+    readme = tmp_path / "release-notes.txt"
+    if contents is not None:
+        readme.write_bytes(contents)
+    output.parent.mkdir()
+    output.write_bytes(b"previous validated package")
+    with pytest.raises((OSError, ValueError)):
+        package_firmware(build, boot_app0, output, "verification-only", readme=readme)
+    assert output.read_bytes() == b"previous validated package"
+    assert list(output.parent.iterdir()) == [output]

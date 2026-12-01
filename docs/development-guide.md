@@ -12,7 +12,8 @@ push-based Stack-chan voice avatar in this repository.
   same C++ writer and send its wire bytes to the real WebSocket/MCP service.
 - `firmware/src/`: firmware services for HTTP control, microphone capture,
   playback, face display, servos, camera, Wi-Fi, notifications, and chat.
-- `firmware/data/`: SPIFFS face PNGs that are uploaded to the device.
+- `firmware/data/`: GIF sources compiled into `firmware/src/gif_assets.h`,
+  plus legacy PNGs that the current animated face renderer does not use.
 - `firmware/config.h.example`: safe template for local Wi-Fi, audio, and display
   settings.
 - `faces/`: source or companion face assets.
@@ -61,8 +62,8 @@ Key files:
   WAV building, and API/MCP recording behavior.
 - `firmware/src/playback_service.cpp`: non-blocking audio download, speaker
   playback, and lip sync.
-- `firmware/src/face_service.cpp`: SPIFFS PNG face loading and expression
-  switching.
+- `firmware/src/face_service.cpp`: flash-resident AnimatedGIF playback and
+  expression switching.
 - `firmware/src/servo_service.cpp`: SCServo yaw/pitch control and diagnostics.
 - `firmware/src/camera_service.cpp`: CoreS3 GC0308 camera capture and JPEG
   conversion.
@@ -81,8 +82,11 @@ pio device monitor
 pio run -t uploadfs
 ```
 
-`uploadfs` is required after changing files under `firmware/data/`, including
-face PNG assets.
+Current face GIFs are embedded in the application. After replacing them, run
+`python scripts/generate_gif_assets.py` from the repository root, rebuild the
+appropriate firmware environment, and update the application. `uploadfs` does
+not replace embedded GIFs. For an already provisioned recovery-20261118.3 device,
+use the runtime build and the precompiled package's `--flash-only` upgrade flow.
 
 The current PlatformIO environment is `m5stack-cores3`:
 
@@ -556,23 +560,30 @@ calling live Stack-chan endpoints.
 
 ## Face Assets
 
-Face PNG paths are hard-coded in `firmware/src/face_service.cpp` and must match
-files under `firmware/data/`:
+The AnimatedGIF renderer reads arrays in `firmware/src/gif_assets.h`. Generate
+that header from the complete set of GIF files under `firmware/data/`:
 
-- `/A_calm_320x240.png`
-- `/B_thinking_320x240.png`
-- `/C_happy_320x240.png`
-- `/D_sleepy_320x240.png`
-- `/E_shy_320x240.png`
-- `/F_smug_320x240.png`
-- `/G_pouty_320x240.png`
+- `A_calm.gif`
+- `B_thinking.gif`
+- `C_happy.gif`
+- `D_sleepy.gif`
+- `E_shy.gif`
+- `F_smug.gif`
+- `G_pouty.gif`
 
-After changing face assets, upload the SPIFFS image:
+After changing face assets, regenerate the header and rebuild the provisioned
+runtime firmware:
 
 ```sh
-cd firmware
-pio run -t uploadfs
+python scripts/generate_gif_assets.py
+pio run -d firmware -e m5stack-cores3-runtime
 ```
+
+The Gojo asset set keeps six full opaque frames at 170 ms per frame. Its black
+background covers the previous frame without requiring transparency disposal.
+The renderer does not support arbitrary delta-frame horizontal offsets; do not
+export cropped delta frames. See the [2026-12-01 asset validation](gojo-face-assets-troubleshooting-2026-12-01.md)
+for the legacy `smug` canvas adaptation and source checksums.
 
 The face service mounts SPIFFS, preloads all face PNGs into PSRAM, and draws
 from memory for faster switching.

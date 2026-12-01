@@ -1,4 +1,21 @@
-# CoreS3 recovery-20261118.3
+# CoreS3 猫耳五条悟 gojo-20261201.1
+
+[下载新表情烧录包](https://github.com/zhaoyan031218-sketch/stackchan-mcp/raw/refs/heads/codex/gojo-faces-20261201/releases/cores3-gojo-20261201.1.zip)
+
+1,227,735 字节。沿用已正常工作的 .3 运行代码，替换七组表情 GIF。
+每组六帧、每帧 170ms。完整解压后运行 `START-SETUP.cmd --flash-only --port COM7`。
+
+SHA-256：`b37b1de53677bb4ecc6df83971e4cb0fb9820f9726c97dae55272d3c2413e6cb`
+
+[离线屏幕预览包](https://github.com/zhaoyan031218-sketch/stackchan-mcp/raw/refs/heads/codex/gojo-faces-20261201/releases/cores3-gojo-preview-20261201.1.zip)
+为 580,938 字节，解压后打开 index.html。
+SHA-256：`4045a4efdc8275b6000eca6be1af4e005aaa806e82f31e7daf89d193575cf43a`
+
+[升级步骤](../START-HERE.zh-CN.md) · [验证与实机边界](../docs/gojo-face-assets-troubleshooting-2026-12-01.md)
+
+以下旧版本保留不变，作为历史记录和回退材料。
+
+## CoreS3 recovery-20261118.3
 
 [下载 20261118.3 升级包](https://github.com/zhaoyan031218-sketch/stackchan-mcp/raw/refs/heads/codex/cores3-rebuild-20261118/releases/cores3-recovery-20261118.3.zip)
 

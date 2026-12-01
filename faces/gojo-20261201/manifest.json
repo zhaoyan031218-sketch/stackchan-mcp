@@ -1,0 +1,360 @@
+{
+  "asset_version": "gojo-20261201.1",
+  "baseline": "ca8f186837716fca72e151af6d6193496a99a91e",
+  "source_archive_sha256": "94cd2ed42ffacc8224189afe678a0ac75134f69e907f8a2bda722057cb65f238",
+  "pillow_version": "13.0.0",
+  "conversion": "Full original canvas alpha-composited on black, Lanczos to 192x192; one 256-color palette per expression, no dithering; no redrawing or individual-frame alignment changes.",
+  "smug_layout": "Keep 288x288 canvas; content at (32,0) maps to the same 240x240 centered display as 192x192 assets under the unchanged 5/4 renderer.",
+  "assets": [
+    {
+      "expression": "calm",
+      "filename": "A_calm.gif",
+      "canvas": [
+        192,
+        192
+      ],
+      "content": [
+        192,
+        192
+      ],
+      "content_offset": [
+        0,
+        0
+      ],
+      "frames": 6,
+      "duration_ms": 170,
+      "loop": 0,
+      "disposal": 2,
+      "full_frame_rectangles": true,
+      "background": "opaque black",
+      "bytes": 65703,
+      "sha256": "ada42dbaaf8f4bccedaedf14a14658993f7f20e6324734a32d76674a2515ff43",
+      "source_frames": [
+        {
+          "filename": "A_calm/frame_01.png",
+          "sha256": "e399718d58d67e4e623c74193d36e40ff9254ce1637456c6b3db222bce5ce1d0"
+        },
+        {
+          "filename": "A_calm/frame_02.png",
+          "sha256": "c47f018d3af79037642ded2743f71a228c9d9ede1f8ed90a50ef8e01f352ed6c"
+        },
+        {
+          "filename": "A_calm/frame_03.png",
+          "sha256": "e399718d58d67e4e623c74193d36e40ff9254ce1637456c6b3db222bce5ce1d0"
+        },
+        {
+          "filename": "A_calm/frame_04.png",
+          "sha256": "c47f018d3af79037642ded2743f71a228c9d9ede1f8ed90a50ef8e01f352ed6c"
+        },
+        {
+          "filename": "A_calm/frame_05.png",
+          "sha256": "e399718d58d67e4e623c74193d36e40ff9254ce1637456c6b3db222bce5ce1d0"
+        },
+        {
+          "filename": "A_calm/frame_06.png",
+          "sha256": "c47f018d3af79037642ded2743f71a228c9d9ede1f8ed90a50ef8e01f352ed6c"
+        }
+      ]
+    },
+    {
+      "expression": "thinking",
+      "filename": "B_thinking.gif",
+      "canvas": [
+        192,
+        192
+      ],
+      "content": [
+        192,
+        192
+      ],
+      "content_offset": [
+        0,
+        0
+      ],
+      "frames": 6,
+      "duration_ms": 170,
+      "loop": 0,
+      "disposal": 2,
+      "full_frame_rectangles": true,
+      "background": "opaque black",
+      "bytes": 66057,
+      "sha256": "a5ce09abe7372ae4621aee1fcd745de713fba51160a85eff9d2bbeba5752195e",
+      "source_frames": [
+        {
+          "filename": "B_thinking/frame_01.png",
+          "sha256": "75ecd50f0d0c3532a2eb79b9281adea210ce12ba2d49d85885ebf2f213714d86"
+        },
+        {
+          "filename": "B_thinking/frame_02.png",
+          "sha256": "b4b40561ca5ed17b2fc941d7d74567a54bb07301886a333c0662b4606176bcff"
+        },
+        {
+          "filename": "B_thinking/frame_03.png",
+          "sha256": "39c4916b886d3cb84cd57d29832f71bdb2783f71a87f553b5f68ed16d4962bb7"
+        },
+        {
+          "filename": "B_thinking/frame_04.png",
+          "sha256": "16d8ff772aa44458c4c7e84d7e4908486cb4a244fe1eb783186b2adec8b5fd73"
+        },
+        {
+          "filename": "B_thinking/frame_05.png",
+          "sha256": "75ecd50f0d0c3532a2eb79b9281adea210ce12ba2d49d85885ebf2f213714d86"
+        },
+        {
+          "filename": "B_thinking/frame_06.png",
+          "sha256": "b4b40561ca5ed17b2fc941d7d74567a54bb07301886a333c0662b4606176bcff"
+        }
+      ]
+    },
+    {
+      "expression": "happy",
+      "filename": "C_happy.gif",
+      "canvas": [
+        192,
+        192
+      ],
+      "content": [
+        192,
+        192
+      ],
+      "content_offset": [
+        0,
+        0
+      ],
+      "frames": 6,
+      "duration_ms": 170,
+      "loop": 0,
+      "disposal": 2,
+      "full_frame_rectangles": true,
+      "background": "opaque black",
+      "bytes": 70144,
+      "sha256": "865742e07c1a5aeee1d95f256203066afac04160cd062187e27a2ed3da9b4629",
+      "source_frames": [
+        {
+          "filename": "C_happy/frame_01.png",
+          "sha256": "3a3f43808c37b736bd30578bc8d76935667f0cad83ad9854481aa2496c5dcd25"
+        },
+        {
+          "filename": "C_happy/frame_02.png",
+          "sha256": "44618d31dbf226ac03f468200da1225af7c936e179d237e4153a727e5a52f33a"
+        },
+        {
+          "filename": "C_happy/frame_03.png",
+          "sha256": "8c73056cb6d3dd3c310eab841e5c261e586aed98b5a4f00b9a26b20b45782813"
+        },
+        {
+          "filename": "C_happy/frame_04.png",
+          "sha256": "61cc3ffc24ff8dd7485d81cc5bf3b0f0f558da25edce8b781d8aa684d4d0bfb3"
+        },
+        {
+          "filename": "C_happy/frame_05.png",
+          "sha256": "51ff947f070eaac8a06fa7248e13e3609266648b30c27bba69a4cf480b46adf4"
+        },
+        {
+          "filename": "C_happy/frame_06.png",
+          "sha256": "44618d31dbf226ac03f468200da1225af7c936e179d237e4153a727e5a52f33a"
+        }
+      ]
+    },
+    {
+      "expression": "sleepy",
+      "filename": "D_sleepy.gif",
+      "canvas": [
+        192,
+        192
+      ],
+      "content": [
+        192,
+        192
+      ],
+      "content_offset": [
+        0,
+        0
+      ],
+      "frames": 6,
+      "duration_ms": 170,
+      "loop": 0,
+      "disposal": 2,
+      "full_frame_rectangles": true,
+      "background": "opaque black",
+      "bytes": 63670,
+      "sha256": "8a3b3730ffc69277690a5ea15bf6d91749ddc3ae32ec267beb0f3e7c25835258",
+      "source_frames": [
+        {
+          "filename": "D_sleepy/frame_01.png",
+          "sha256": "39dbf56fcdb5fe7fe283383eedba633dc3769fb911e8193abf42de6f7e6216c2"
+        },
+        {
+          "filename": "D_sleepy/frame_02.png",
+          "sha256": "468763c4a26b8d1b6585344489ed466729b346396fed6bb0b4908e30c200bbba"
+        },
+        {
+          "filename": "D_sleepy/frame_03.png",
+          "sha256": "9c99324c8985c692e099ad2f39441c6744473e031d2b2d6e2cdbca051431e1c9"
+        },
+        {
+          "filename": "D_sleepy/frame_04.png",
+          "sha256": "6dad170ceb2d897753aa0caa36aa1f33d9c49f59e86cdc3235e5fda1b2af5289"
+        },
+        {
+          "filename": "D_sleepy/frame_05.png",
+          "sha256": "7b9cbbf63989b5e6e7350d22f28cb7b87c576f6353b243df2893b4e05d456f25"
+        },
+        {
+          "filename": "D_sleepy/frame_06.png",
+          "sha256": "91e9be4c11c98941e010f622a48374304a1ad848a87f4861a2e9a1a16670c43e"
+        }
+      ]
+    },
+    {
+      "expression": "shy",
+      "filename": "E_shy.gif",
+      "canvas": [
+        192,
+        192
+      ],
+      "content": [
+        192,
+        192
+      ],
+      "content_offset": [
+        0,
+        0
+      ],
+      "frames": 6,
+      "duration_ms": 170,
+      "loop": 0,
+      "disposal": 2,
+      "full_frame_rectangles": true,
+      "background": "opaque black",
+      "bytes": 67472,
+      "sha256": "b25dd36ec1ed139d4803b32dd75a1b77821d8ebceeb6ae180b03a803bf90de4a",
+      "source_frames": [
+        {
+          "filename": "E_shy/frame_01.png",
+          "sha256": "7df4de98a7bbd880e81e7d9f1dddc49129188129167a9675e6957ea56a4ceec6"
+        },
+        {
+          "filename": "E_shy/frame_02.png",
+          "sha256": "536897d3ce27a3a25c8c23d4dba58301360c874f8598ac61b73fda26fa0d6bdc"
+        },
+        {
+          "filename": "E_shy/frame_03.png",
+          "sha256": "dabca4dd851b006c4be4898601cde13f3c00d905b39450b0ae35a95cc7ebcd15"
+        },
+        {
+          "filename": "E_shy/frame_04.png",
+          "sha256": "df79ca5b5a3b47907295d6895e621b04e566a082033f613d174483c205f67946"
+        },
+        {
+          "filename": "E_shy/frame_05.png",
+          "sha256": "1c6d528003e11f27a57a3737ff56c2b96d249cdbbb9f29b46fa665d17fb7f36c"
+        },
+        {
+          "filename": "E_shy/frame_06.png",
+          "sha256": "296dbc09bc005da65a5d7d059b45d1d6e5e0f145976be24455f6ce032e27a0fe"
+        }
+      ]
+    },
+    {
+      "expression": "smug",
+      "filename": "F_smug.gif",
+      "canvas": [
+        288,
+        288
+      ],
+      "content": [
+        192,
+        192
+      ],
+      "content_offset": [
+        32,
+        0
+      ],
+      "frames": 6,
+      "duration_ms": 170,
+      "loop": 0,
+      "disposal": 2,
+      "full_frame_rectangles": true,
+      "background": "opaque black",
+      "bytes": 65715,
+      "sha256": "baf02cf7cd1188a0ab460caa8c98b7f2ea84458f8b5e3680570a3101a30fd9d2",
+      "source_frames": [
+        {
+          "filename": "F_smug/frame_01.png",
+          "sha256": "b808080884c2a78b8d162e4dcb106662cc5f15d78778c7b4706be344de7c1804"
+        },
+        {
+          "filename": "F_smug/frame_02.png",
+          "sha256": "77540998abb3447518903b0f2f6cb782a01e5ba7af92f35584ab2ff8d2935d31"
+        },
+        {
+          "filename": "F_smug/frame_03.png",
+          "sha256": "b808080884c2a78b8d162e4dcb106662cc5f15d78778c7b4706be344de7c1804"
+        },
+        {
+          "filename": "F_smug/frame_04.png",
+          "sha256": "77540998abb3447518903b0f2f6cb782a01e5ba7af92f35584ab2ff8d2935d31"
+        },
+        {
+          "filename": "F_smug/frame_05.png",
+          "sha256": "b808080884c2a78b8d162e4dcb106662cc5f15d78778c7b4706be344de7c1804"
+        },
+        {
+          "filename": "F_smug/frame_06.png",
+          "sha256": "77540998abb3447518903b0f2f6cb782a01e5ba7af92f35584ab2ff8d2935d31"
+        }
+      ]
+    },
+    {
+      "expression": "pouty",
+      "filename": "G_pouty.gif",
+      "canvas": [
+        192,
+        192
+      ],
+      "content": [
+        192,
+        192
+      ],
+      "content_offset": [
+        0,
+        0
+      ],
+      "frames": 6,
+      "duration_ms": 170,
+      "loop": 0,
+      "disposal": 2,
+      "full_frame_rectangles": true,
+      "background": "opaque black",
+      "bytes": 61492,
+      "sha256": "d74a1ce5f5038849d75e032b4f5a221e9ef41f75f619cdb7eb352bbeee89de77",
+      "source_frames": [
+        {
+          "filename": "G_pouty/frame_01.png",
+          "sha256": "7fb8b7cfbaff73ebbdb893d9b5b6dfbf7e9240197b4203133021e0937f3bb92f"
+        },
+        {
+          "filename": "G_pouty/frame_02.png",
+          "sha256": "e6048923d39254f08e1609f3d6f5f5d1c10152966a7763ee6e0dffb8910c9612"
+        },
+        {
+          "filename": "G_pouty/frame_03.png",
+          "sha256": "4464544f56170050cbdef3672b4b6a0661e530490ba9fd2e8199fd13b0eab751"
+        },
+        {
+          "filename": "G_pouty/frame_04.png",
+          "sha256": "d8e1e78354ce0d7ea7e946ae0cedacc606a06c999ee43c64d8b7741ecdd5c95c"
+        },
+        {
+          "filename": "G_pouty/frame_05.png",
+          "sha256": "28e0d5182a35de37cbf0289468f5ee21c8fa46b7b462a8e8eeaf8495f8c8eb25"
+        },
+        {
+          "filename": "G_pouty/frame_06.png",
+          "sha256": "f8e055268a277260ce66992b016e2f6bd3e5ed54eeac98a5c8bbb463da211d62"
+        }
+      ]
+    }
+  ]
+}

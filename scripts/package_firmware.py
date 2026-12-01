@@ -143,7 +143,13 @@ Kelivo 能连接 MCP 只证明前端到服务器连通，不能证明机器人�
 """
 
 
-def package_firmware(build_dir: Path, boot_app0: Path, output: Path, profile: str) -> dict[str, object]:
+def package_firmware(
+    build_dir: Path,
+    boot_app0: Path,
+    output: Path,
+    profile: str,
+    readme: Path | None = None,
+) -> dict[str, object]:
     if profile not in PROFILES:
         raise ValueError("An explicit supported artifact profile is required")
     if profile != "verification-only" and build_dir.name.endswith("-public"):
@@ -173,7 +179,9 @@ def package_firmware(build_dir: Path, boot_app0: Path, output: Path, profile: st
         manifest["setup_protocol"] = 1
     payloads = dict(images)
     payloads["manifest.json"] = (json.dumps(manifest, indent=2, ensure_ascii=False) + "\n").encode()
-    payloads["README-zh.txt"] = instructions(profile).encode()
+    readme_bytes = instructions(profile).encode() if readme is None else read_complete_file(readme)
+    readme_bytes.decode("utf-8")
+    payloads["README-zh.txt"] = readme_bytes
     if profile == "runtime-configurable":
         script_dir = Path(__file__).resolve().parent
         for destination, source in {
@@ -224,9 +232,13 @@ def main() -> int:
     parser.add_argument("--boot-app0", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--profile", required=True, choices=PROFILES)
+    parser.add_argument(
+        "--readme", type=Path,
+        help="UTF-8 text to include as README-zh.txt instead of the generated instructions",
+    )
     args = parser.parse_args()
     try:
-        result = package_firmware(args.build_dir, args.boot_app0, args.output, args.profile)
+        result = package_firmware(args.build_dir, args.boot_app0, args.output, args.profile, args.readme)
     except (OSError, ValueError, zipfile.BadZipFile) as exc:
         print(f"Packaging failed: {exc}", file=sys.stderr)
         return 1

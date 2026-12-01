@@ -188,7 +188,12 @@ The complete Stack-chan unit (CoreS3 + PCB + servo) is available pre-assembled f
 
 ## Custom Animated Expressions
 
-Stack-chan ships with 7 looping animated expressions compiled into `firmware/src/gif_assets.h`. The AnimatedGIF renderer displays them at 192x192 pixels, centered on the 320x240 screen.
+Stack-chan ships with 7 looping animated expressions compiled into `firmware/src/gif_assets.h`.
+This branch contains the user's white-haired, cat-eared Gojo artwork. Each expression has
+six full frames at 170 ms per frame. The unchanged renderer scales 192x192 content to
+240x240, centered on the 320x240 screen. The legacy 288x288 `smug` canvas uses black
+padding to keep the same complete, centered screen result. See
+[asset provenance and validation](docs/gojo-face-assets-troubleshooting-2026-12-01.md).
 
 | Expression | Description |
 |-----------|-------------|
